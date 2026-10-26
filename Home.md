@@ -1,2 +1,2 @@
-`std :: cout << "Hello World"`cpp
+cpp`std :: cout << "Hello World"`
 ## Welcome to the CodeBeat wiki!
